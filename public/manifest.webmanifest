@@ -1,0 +1,1 @@
+{ "name": "Thiên Thu", "short_name": "Thiên Thu", "start_url": "/", "display": "standalone", "background_color": "#170806", "theme_color": "#170806", "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }] }
